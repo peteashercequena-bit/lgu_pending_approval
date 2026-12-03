@@ -4,7 +4,12 @@ Local Government Unit Budget Transparency System
 
 This system is not been approve, just a proposal of a project for the Web system and Technology 2.
 
+Problem
+- The Local Government lacks budget transparency
 
+Target users
+- residents 
+- Filipino citizens
 
 3 Main Features
 - Announcement page
@@ -14,8 +19,4 @@ This system is not been approve, just a proposal of a project for the Web system
 Andrei Abelardo
 Pete Asher Cequena
 Emmanuel Lacebal
-
-Lacebal:
-
-
-Taboy:
+Angel Lyn Emmanuel Taboy
